@@ -1,0 +1,2 @@
+{"type":"Feature","properties":{"label":"SAMPLE / SIMULATED flood extent polygon - not a satellite observation","flooded_area_km2":4.1},
+ "geometry":{"type":"Polygon","coordinates":[[[80.205,12.995],[80.245,12.995],[80.245,12.965],[80.205,12.965],[80.205,12.995]]]}}

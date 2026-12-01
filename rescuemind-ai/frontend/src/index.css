@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', 'Noto Sans Tamil', sans-serif; }
+:focus-visible { outline: 2px solid #35C6D8; outline-offset: 2px; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 8px; top: 8px; z-index: 100; background: #4F8CFF; color: #0B1220; padding: 8px 12px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }

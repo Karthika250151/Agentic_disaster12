@@ -1,0 +1,17 @@
+{
+  "dataset": "synthetic (seeded, n=500)",
+  "noise": {
+    "gps_sigma_m": 2.0,
+    "heading_sigma_deg": 2.0,
+    "altitude_sigma_fraction": 0.02
+  },
+  "assumptions": "nadir camera, flat terrain, no lens distortion",
+  "result": {
+    "n": 500,
+    "mean_m": 3.185,
+    "median_m": 2.926,
+    "max_m": 12.188,
+    "within_10m_fraction": 0.998
+  },
+  "limitations": "Synthetic: validates projection math only. Real-world error will be larger (terrain relief, gimbal tilt, lens distortion, GPS/RTK quality). Target of <=10 m is NOT claimed for real flights."
+}

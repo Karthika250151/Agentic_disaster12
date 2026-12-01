@@ -1,0 +1,13 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29
+pydantic>=2.6,<3
+python-multipart>=0.0.9
+numpy>=1.26
+opencv-python-headless>=4.9
+pillow>=10.2
+ultralytics>=8.2          # YOLO inference (heavy; optional at import time)
+google-genai>=0.3         # Gemini
+google-cloud-firestore>=2.16
+google-cloud-storage>=2.16
+firebase-admin>=6.5
+earthengine-api>=0.1.390
